@@ -29,7 +29,7 @@ gradlePlugin {
 dependencies {
     api(libs.semver)
 
-    testImplementation(libs.kotest.runner.junit5)
+    testImplementation(libs.kotest.runner.junit6)
     testImplementation(libs.kotest.property)
 }
 

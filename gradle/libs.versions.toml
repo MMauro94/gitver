@@ -5,7 +5,7 @@ semver = "3.1.0"
 vanniktechMavenPublish = "0.37.0"
 
 [libraries]
-kotest-runner-junit5 = { module = "io.kotest:kotest-runner-junit5", version.ref = "kotest" }
+kotest-runner-junit6 = { module = "io.kotest:kotest-runner-junit6", version.ref = "kotest" }
 kotest-property = { module = "io.kotest:kotest-property", version.ref = "kotest" }
 semver = { module = "io.github.z4kn4fein:semver", version.ref = "semver" }
 
