@@ -37,7 +37,7 @@ jobs:
       - name: Setup project
         uses: $/.github/actions/setup
 
-      - name: Run unit tests tests
+      - name: Run unit tests
         run: ./gradlew test --scan
 
       - name: Upload HTML test report
