@@ -1,7 +1,7 @@
 # gitver
 
 [![GitHub License](https://img.shields.io/github/license/MMauro94/gitver)](https://github.com/MMauro94/gitver/blob/main/LICENSE)
-[![Kotlin](https://img.shields.io/badge/kotlin-2.4.20-blue?logo=kotlin)](http://kotlinlang.org)
+[![Kotlin](https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2FMMauro94%2Fgitver%2Frefs%2Fheads%2Fmain%2Fgradle%2Flibs.versions.toml&query=%24.versions.kotlin&logo=kotlin&label=Kotlin)](http://kotlinlang.org)
 [![Maven Central Version](https://img.shields.io/maven-central/v/dev.mmauro/gitver)](https://central.sonatype.com/artifact/dev.mmauro/gitver)
 
 A tiny and lightweight Gradle plugin for GIT tags-based semantic versioning.

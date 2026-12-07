@@ -1,10 +1,10 @@
 import org.jetbrains.kotlin.gradle.dsl.abi.ExperimentalAbiValidation
 
 plugins {
-    kotlin("jvm") version "2.5.0"
-    id("java-gradle-plugin")
+    alias(libs.plugins.kotlin.jvm)
     alias(libs.plugins.ktlint)
     alias(libs.plugins.mavenPublish)
+    id("java-gradle-plugin")
     id("dev.mmauro.gitver") version "0.2.0"
 }
 
