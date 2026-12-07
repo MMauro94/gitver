@@ -180,11 +180,11 @@ class DefaultGitVerExtensionIntegrationTest : FunSpec(
                         Inc.PATCH to "1.1.1-SNAPSHOT",
                         Inc.MINOR to "1.2.0-SNAPSHOT",
                         Inc.MAJOR to "2.0.0-SNAPSHOT",
-                    ) { (snapshotIncrement, expectedVersion) ->
+                    ) { [snapshotIncrement, expectedVersion] ->
                         val extension = repo.gitVerExtension()
 
                         var calls = 0
-                        extension.snapshotIncrement.set { version, commits, isDirty ->
+                        extension.snapshotIncrement.set { version, commits, _ ->
                             withClue("SnapshotIncrementCalculator is called with correct version") {
                                 version shouldBe Version.parse("1.1.0-rc.1")
                             }
