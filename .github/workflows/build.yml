@@ -21,7 +21,6 @@ jobs:
 
   ktlint:
     name: "Run Ktlint"
-    if: false
     runs-on: ubuntu-latest
     steps:
       - name: Setup project
@@ -33,7 +32,7 @@ jobs:
   test:
     runs-on: "ubuntu-latest"
     name: Run unit tests
-    needs: [abi]
+    needs: [abi, ktlint]
     steps:
       - name: Setup project
         uses: $/.github/actions/setup
