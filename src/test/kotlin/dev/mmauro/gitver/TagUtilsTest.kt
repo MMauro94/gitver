@@ -45,7 +45,7 @@ class TagUtilsTest : FunSpec(
 
         context("fromTag") {
             context("correctly parses valid version tags") {
-                withTests(nameFn = { it.first }, validTags) { (tag, version) ->
+                withTests(nameFn = { it.first }, validTags) { [tag, version] ->
                     Version.fromTag(tag) shouldBe version
                 }
             }
@@ -60,7 +60,7 @@ class TagUtilsTest : FunSpec(
         }
 
         context("toTag") {
-            withTests(validTags) { (tag, version) ->
+            withTests(validTags) { [tag, version] ->
                 version.toTag() shouldBe tag
             }
         }
@@ -88,7 +88,7 @@ class TagUtilsTest : FunSpec(
                     "ver1" to false,
                     "1245678" to true,
                 ),
-            ) { (tag, expected) ->
+            ) { [tag, expected] ->
                 tag.looksLikeVersionTag() shouldBe expected
             }
         }
@@ -103,7 +103,7 @@ class TagUtilsTest : FunSpec(
                 listOf("2.9.9", "10.0.0") to "10.0.0",
                 listOf("1.0.1", "1.1.0") to "1.1.0",
                 listOf("1.0.0", "1.0.1+9876", "1.1.0+1234") to "1.1.0",
-            ) { (versions, expected) ->
+            ) { [versions, expected] ->
                 val versions = versions.map(Version::parse)
                 val expected = expected?.let(Version::parse)
 
