@@ -94,7 +94,7 @@ Based on where `HEAD` points to, the plugin will provide the following values:
 |---------------------------------|-------------------|--------------|-------------------|
 | `currentVersion`                | `0.1.0-SNAPSHOT`¹ | `1.1.0`      | `1.0.1-SNAPSHOT`¹ |
 | `lastTaggedVersion`             | _N/A_             | `1.1.0`      | `1.0.0`           |
-| `commitsSinceLastTaggedVersion` | `[A]`             | `[]`         | `[]`              |
+| `commitsSinceLastTaggedVersion` | `[A, B]`          | `[]`         | `[]`              |
 
 | What                            | `HEAD` @ `H` | `HEAD` @ `H` (with uncommitted changes) | `HEAD` @ `G`      |
 |---------------------------------|--------------|-----------------------------------------|-------------------|
