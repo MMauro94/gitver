@@ -2,7 +2,9 @@ import org.jetbrains.kotlin.gradle.dsl.abi.ExperimentalAbiValidation
 
 plugins {
     alias(libs.plugins.kotlin.jvm)
-    alias(libs.plugins.ktlint)
+    // TODO add once plugin supports Ktlint 2.0+
+    // https://github.com/JLLeitschuh/ktlint-gradle/issues/1151
+    // alias(libs.plugins.ktlint)
     alias(libs.plugins.mavenPublish)
     id("java-gradle-plugin")
     id("dev.mmauro.gitver") version "0.2.0"
