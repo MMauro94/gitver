@@ -5,7 +5,7 @@ plugins {
     alias(libs.plugins.ktlint)
     alias(libs.plugins.mavenPublish)
     id("java-gradle-plugin")
-    id("dev.mmauro.gitver") version "0.2.0"
+    id("dev.mmauro.gitver") version "0.3.0"
 }
 
 group = "dev.mmauro"
