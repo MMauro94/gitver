@@ -1,7 +1,7 @@
 [versions]
 kotest = "6.2.7"
 kotlin = "2.5.0"
-ktlint-plugin = "15.0.0"
+ktlint-plugin = "15.0.1"
 semver = "3.1.0"
 vanniktechMavenPublish = "0.37.0"
 
