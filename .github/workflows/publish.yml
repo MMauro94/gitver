@@ -18,6 +18,8 @@ jobs:
     steps:
       - name: Setup project
         uses: $/.github/actions/setup
+        with:
+          fetch-depth: 0
 
       - name: Publish to MavenCentral
         run: ./gradlew publishAndReleaseToMavenCentral --no-configuration-cache

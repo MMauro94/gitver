@@ -1,11 +1,19 @@
 name: Setup Gradle
 description: Checkout, configure Java and Gradle
 
+inputs:
+  fetch-depth:
+    description: Number of commits to fetch (0 means all history)
+    required: false
+    default: '1'
+
 runs:
   using: composite
   steps:
     - name: Checkout
       uses: actions/checkout@v6
+      with:
+        fetch-depth: ${{ inputs.fetch-depth }}
 
     - name: Setup Java
       uses: actions/setup-java@v5
